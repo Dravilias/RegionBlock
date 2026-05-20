@@ -1,0 +1,21 @@
+.tr-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 3px;
+    margin-left: 7px;
+    padding: 1px 7px;
+    background: rgba(29, 155, 240, 0.08);
+    border: 1px solid rgba(29, 155, 240, 0.25);
+    border-radius: 9999px;
+    font-size: 11px;
+    color: rgb(29, 155, 240);
+    white-space: nowrap;
+    cursor: default;
+    vertical-align: middle;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.tr-badge::before {
+    content: "📍";
+    font-size: 10px;
+}

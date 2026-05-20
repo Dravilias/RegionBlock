@@ -1,0 +1,25 @@
+{
+    "manifest_version": 3,
+    "name": "Region Block",
+    "version": "1.0.0",
+    "description": "Shows tweet author locations and hides blocked regions",
+    "permissions": ["storage"],
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "Region Block"
+    },
+    "web_accessible_resources": [
+        {
+            "resources": ["scripts/pageScript.js"],
+            "matches": ["*://twitter.com/*", "*://x.com/*"]
+        }
+    ],
+    "content_scripts": [
+        {
+            "matches": ["*://twitter.com/*", "*://x.com/*"],
+            "js": ["scripts/content.js"],
+            "css": ["styles/style.css"],
+            "run_at": "document_idle"
+        }
+    ]
+}
